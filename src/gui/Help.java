@@ -36,7 +36,7 @@ public class Help {
 	
 		JEditorPane gpl=null;
 		try{
-			File file1=new File("resource/gpl-license.html");
+			File file1=new File("resource/mitnc-license.html");
 			String path=file1.getAbsolutePath();
 			path="file:"+path;
 			gpl=new JEditorPane();
@@ -50,7 +50,7 @@ public class Help {
 		JScrollPane sp2=new JScrollPane(gpl);
 	
 		help.add("About",sp1);
-		help.add("GPL License",sp2);
+		help.add("MITNC License",sp2);
 		help.add("System Information",new SystemPropertiesPanel());
 		content.add(help);
 		helpFrame.setSize(600,700);
